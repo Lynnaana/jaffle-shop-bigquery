@@ -1,0 +1,25 @@
+====================================================================
+  RAPPORT DE MIGRATION DBT
+  Genere le : 2026-04-30 16:23:01
+====================================================================
+
+  Fichiers modifies  : 1
+  Changements totaux : 2
+
+────────────────────────────────────────────────────────────────────
+  FICHIER : C:\Users\lynna.moussaoui\Downloads\jaffle-shop-main (1)\jaffle-shop-main\.env
+  2 changement(s)
+
+  [1] Normalisation variable .env
+      Chemin : ligne 3
+      Avant  : MY_SECRET=a_secret
+      Apres  : DBT_MY_SECRET=a_secret
+
+  [2] Normalisation variable .env
+      Chemin : ligne 4
+      Avant  : my_variable=a_variable
+      Apres  : DBT_MY_VARIABLE=a_variable
+
+====================================================================
+  FIN DU RAPPORT
+====================================================================

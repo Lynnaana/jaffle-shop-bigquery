@@ -1,0 +1,11 @@
+snapshots:
+    - name: customers_snapshot
+      relation: source('ecom','customers')
+      config:
+        schema: snapshots
+        database: jaffle-shop-495414
+        unique_key: id
+        strategy: check
+        check_cols: ['id', 'name']
+        hard_deletes: ignore
+        dbt_valid_to_current: "TIMESTAMP('9999-12-31')"
